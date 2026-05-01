@@ -1,0 +1,82 @@
+/* PAGE */
+.category-page {
+  padding: 105px 60px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.category-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.category-header h1 {
+  font-size: 34px;
+  color: #0f172a;
+}
+
+.category-header p {
+  color: #64748b;
+}
+
+/* SEARCH */
+.search-box {
+  display: block;
+  margin: 20px auto;
+  padding: 12px;
+  width: 320px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #38bdf8;
+}
+
+/* GRID (PRO LOOK 🔥) */
+.sub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+/* CARD */
+.sub-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+
+  text-align: center;
+  font-weight: 600;
+  color: #0f172a;
+
+  transition: 0.3s;
+  cursor: pointer;
+
+  /* subtle shadow */
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+/* HOVER */
+.sub-card:hover {
+  transform: translateY(-6px);
+  border-color: #38bdf8;
+  box-shadow: 0 12px 25px rgba(56, 189, 248, 0.25);
+  color: #0ea5e9;
+}
+
+/* ACTIVE CLICK EFFECT */
+.sub-card:active {
+  transform: scale(0.97);
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .search-box {
+    width: 100%;
+  }
+}
