@@ -2,7 +2,6 @@ import { useState } from "react";
 import "./Contact.css";
 
 function Contact() {
-
   // 🔥 STATE
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -46,7 +45,6 @@ function Contact() {
       setTimeout(() => {
         setStatus("idle");
       }, 5000);
-
     } catch (err) {
       setStatus("error");
 
@@ -58,7 +56,6 @@ function Contact() {
 
   return (
     <div className="contact-page">
-
       {/* HEADER */}
       <div className="contact-header">
         <h1>Contact Us</h1>
@@ -67,10 +64,8 @@ function Contact() {
 
       {/* GRID */}
       <div className="contact-grid">
-
         {/* LEFT */}
         <div className="contact-info">
-
           <h3>Semicon Pak Technologies</h3>
           <p>Electronics Engineering & Repair Services</p>
 
@@ -78,22 +73,30 @@ function Contact() {
           <div className="info-box">📧 info@semiconpk.com</div>
 
           <div className="social-buttons">
-            <a href="https://wa.me/923008406205" target="_blank" rel="noreferrer" className="whatsapp">
+            <a
+              href="https://wa.me/923008406205"
+              target="_blank"
+              rel="noreferrer"
+              className="whatsapp"
+            >
               WhatsApp
             </a>
-            <a href="https://facebook.com" target="_blank" rel="noreferrer" className="facebook">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noreferrer"
+              className="facebook"
+            >
               Facebook
             </a>
           </div>
-
         </div>
 
         {/* RIGHT FORM */}
         <form className="contact-form" onSubmit={handleSubmit}>
-
           <input
             type="text"
-            placeholder="Your Name"
+            placeholder="Your name"
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
@@ -133,11 +136,8 @@ function Contact() {
             {status === "error" && "Error ❌"}
             {status === "idle" && "Send Message"}
           </button>
-
         </form>
-
       </div>
-
     </div>
   );
 }
